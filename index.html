@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Crypto Market</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Crypto Market</h1>
+
+    <div class="controls">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search by name or symbol"
+      />
+      <button onclick="sortByMarketCap()">Sort by Market Cap</button>
+      <button onclick="sortByPercentage()">Sort by % Change</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Name</th>
+          <th>Symbol</th>
+          <th>Current Price</th>
+          <th>Total Volume</th>
+          <th>Market Cap</th>
+          <th>24h % Change</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>

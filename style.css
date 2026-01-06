@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.controls {
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 8px;
+  width: 250px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: grey;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid black;
+  text-align: center;
+}
+
+img {
+  width: 30px;
+}
+
+.green{
+    color: green;
+}
+.red{
+    color:red;
+}
